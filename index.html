@@ -1,0 +1,71 @@
+﻿<!-- ======================= -->
+<!-- FILE 1: index.html -->
+<!-- ======================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebook Pintar Perawatan Kucing di Rumah</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lottie-web@5.12.2/build/player/lottie.min.js" defer></script>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Ebook Pintar <span>Perawatan Kucing</span></h1>
+
+  <div class="promo-text">
+    Pelajari cara merawat kucing di rumah agar
+    <span class="highlight">sehat, bersih, dan bahagia</span>
+    tanpa ribet!
+  </div>
+
+  <div class="hero-image">
+    <img src="image.webp" alt="Ebook Kucing" width="320">
+  </div>
+
+  <button id="ctaBtn" class="cta-btn">
+    <b>DOWNLOAD EBOOK</b>
+  </button>
+</header>
+
+<section class="live-section">
+  <div class="live-box">
+    <div class="live-header">
+      <span>Testimoni Pembaca</span>
+      <span class="live-badge">● LIVE</span>
+    </div>
+
+    <div class="live-list">
+      <div id="liveTrack"></div>
+    </div>
+  </div>
+</section>
+
+<div id="rewardModal" class="modal-overlay">
+  <div class="modal-box dana-style">
+    <div class="success-check">
+      <div id="successLottie"></div>
+    </div>
+
+    <h2>Siap Download Ebook</h2>
+
+    <p class="modal-desc">
+      Klik tombol di bawah untuk download ebook setelah membuka Shopee
+    </p>
+
+    <button class="modal-btn dana-btn" onclick="goDownload()">
+      📥 Download Ebook
+    </button>
+
+    <small class="modal-note">
+      Panduan lengkap • Mudah dipahami • Cocok pemula
+    </small>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
